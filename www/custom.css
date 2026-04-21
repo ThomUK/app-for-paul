@@ -18,6 +18,71 @@ body {
   border-bottom: 3px solid #41B6E6;
 }
 
+/* Mobile navbar: ensure the hamburger toggler is visible and the
+   collapsed menu is readable on small screens. */
+.navbar-toggler {
+  display: inline-block;
+  border: 1px solid rgba(255, 255, 255, 0.6) !important;
+  color: #ffffff !important;
+  padding: 0.25rem 0.5rem;
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 0.2rem rgba(65, 182, 230, 0.5) !important;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255,255,255,1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* Layout fixes for the narrow-screen collapsed menu (below the
+   navbar-expand breakpoint used by bslib, which is 992px). */
+@media (max-width: 991.98px) {
+  /* Hide the long subtitle and the right-hand data note on mobile so
+     the brand stays on one line and the toggler is reachable. */
+  .brand-subtitle,
+  .navbar-data-note {
+    display: none !important;
+  }
+
+  .brand-title {
+    font-size: 1rem;
+  }
+
+  .navbar-brand {
+    white-space: normal;
+    max-width: calc(100vw - 80px);
+    font-size: 1rem;
+  }
+
+  /* When the nav is collapsed, the items stack vertically. Remove the
+     bottom border used for the active/hover indicator on desktop so
+     items don't appear cut off, and give each item more tappable space. */
+  .navbar-collapse {
+    background-color: #005EB8;
+    padding: 0.5rem 0;
+  }
+
+  .navbar-collapse .nav-link {
+    padding: 0.6rem 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .navbar .nav-link:hover,
+  .navbar .nav-link.active {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    background-color: rgba(0, 0, 0, 0.15);
+  }
+}
+
+/* Make content containers comfortable on narrow screens. */
+@media (max-width: 575.98px) {
+  .container, .container-fluid {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+}
+
 .value-box-title {
   font-size: 0.85rem;
   font-weight: 600;
