@@ -1,0 +1,76 @@
+/* NHS-branded typography and colour overrides */
+body {
+  font-family: "Frutiger", "Arial", sans-serif;
+  background-color: #F0F4F5;
+}
+
+.navbar {
+  background-color: #005EB8 !important;
+  border-bottom: 4px solid #003087;
+}
+
+.navbar-brand, .nav-link, .navbar .nav-link {
+  color: #ffffff !important;
+}
+
+.navbar .nav-link:hover, .navbar .nav-link.active {
+  color: #41B6E6 !important;
+  border-bottom: 3px solid #41B6E6;
+}
+
+.value-box-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.card {
+  border: none;
+  border-radius: 4px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.card-header {
+  background-color: #005EB8;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 4px 4px 0 0 !important;
+  padding: 0.6rem 1rem;
+}
+
+.section-heading {
+  color: #003087;
+  font-weight: 700;
+  border-bottom: 2px solid #41B6E6;
+  padding-bottom: 6px;
+  margin-bottom: 16px;
+}
+
+.kpi-strip {
+  background: #ffffff;
+  border-left: 4px solid #005EB8;
+  padding: 10px 16px;
+  margin-bottom: 8px;
+  border-radius: 0 4px 4px 0;
+}
+
+.gap-positive { color: #DA291C; font-weight: bold; }
+.gap-negative { color: #009639; font-weight: bold; }
+
+.filter-panel {
+  background-color: #ffffff;
+  padding: 16px;
+  border-radius: 4px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.dt-container .dataTables_wrapper {
+  font-size: 0.85rem;
+}
+
+.footnote {
+  font-size: 0.75rem;
+  color: #768692;
+  margin-top: 8px;
+}
