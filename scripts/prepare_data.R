@@ -5,7 +5,7 @@ suppressPackageStartupMessages({
   library(stringr)
 })
 
-RDIR  <- "T:/R-projects/app-for-andy"
+RDIR  <- "T:/R-projects/app-for-paul"
 RAW   <- file.path(RDIR, "data/raw/NCC National Schedule_Supressed_2024_25")
 PROC  <- file.path(RDIR, "data/processed")
 dir.create(PROC, recursive = TRUE, showWarnings = FALSE)

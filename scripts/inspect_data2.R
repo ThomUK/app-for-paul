@@ -1,6 +1,6 @@
 library(readxl)
 
-RDIR <- "T:/R-projects/app-for-andy"
+RDIR <- "T:/R-projects/app-for-paul"
 
 # --- NCC Admitted Patient Care: what are actual data rows? ---
 cat("=== NCC APC - first 10 rows raw ===\n")

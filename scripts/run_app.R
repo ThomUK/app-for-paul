@@ -1,1 +1,1 @@
-shiny::runApp("T:/R-projects/app-for-andy", launch.browser = TRUE, port = 7777)
+shiny::runApp("T:/R-projects/app-for-paul", launch.browser = TRUE, port = 7777)

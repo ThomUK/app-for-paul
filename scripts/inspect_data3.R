@@ -1,5 +1,5 @@
 library(readxl)
-RDIR <- "T:/R-projects/app-for-andy"
+RDIR <- "T:/R-projects/app-for-paul"
 f_ann <- file.path(RDIR, "data/raw/26-27-NHSPS-Annex-A-Prices-workbook.xlsx")
 
 # Row 7 is headers for APC sheet — read it
