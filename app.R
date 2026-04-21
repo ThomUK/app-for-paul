@@ -41,8 +41,7 @@ ui <- page_navbar(
   header = tags$head(
     tags$link(rel = "stylesheet", href = "custom.css")
   ),
-  bg = NHS_BLUE,
-  inverse = TRUE,
+  navbar_options = navbar_options(bg = NHS_BLUE, inverse = TRUE),
 
   nav_panel("Overview",
     icon = bsicons::bs_icon("bar-chart-line"),
