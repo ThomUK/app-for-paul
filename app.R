@@ -25,8 +25,9 @@ ui <- page_navbar(
   title = tags$span(
     tags$img(src = "https://www.england.nhs.uk/wp-content/themes/nhsengland/static/img/og-image.png",
              height = "30px", style = "margin-right:10px; vertical-align:middle; display:none"),
-    tags$strong("NHS Cost vs Tariff Explorer"),
+    tags$strong("NHS Cost vs Tariff Explorer", class = "brand-title"),
     tags$span(" | 2024/25 NCC \u2194 2026/27 NHSPS",
+              class = "brand-subtitle",
               style = "font-size:0.8rem; font-weight:normal; opacity:0.8; margin-left:8px;")
   ),
   theme = bs_theme(
@@ -39,6 +40,8 @@ ui <- page_navbar(
     heading_font = font_google("Source Sans Pro", wght = "700")
   ),
   header = tags$head(
+    tags$meta(name = "viewport",
+              content = "width=device-width, initial-scale=1, shrink-to-fit=no"),
     tags$link(rel = "stylesheet", href = "custom.css")
   ),
   navbar_options = navbar_options(bg = NHS_BLUE, inverse = TRUE),
@@ -140,7 +143,8 @@ ui <- page_navbar(
 
   nav_spacer(),
   nav_item(
-    tags$span(style = "color: rgba(255,255,255,0.6); font-size: 0.8rem;",
+    tags$span(class = "navbar-data-note",
+              style = "color: rgba(255,255,255,0.6); font-size: 0.8rem;",
       "Data: NHS England | Costs: 2024/25 | Tariff: 2026/27")
   )
 )
